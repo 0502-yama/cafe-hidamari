@@ -16,7 +16,6 @@
       </nav>
     </header>
     <section class="hero">
-      <img src="hero.jpg" alt="カフェの店内"> 
       <img id="heroImg" src="hero.jpg" alt="カフェの店内">
       <div class="hero-text">
         <h1>ほっと一息、自家焙煎コーヒーの店</h1>
@@ -128,6 +127,9 @@
       }
       document.getElementById(`prevBtn`).addEventListener(`click`,function(){
         showPhoto(heroIndex - 1);
+      });
+      document.getElementById(`nextBtn`).addEventListener(`click`,function(){
+        showPhoto(heroIndex + 1);
       });
       setInterval(function(){
         showPhoto(heroIndex + 1);
