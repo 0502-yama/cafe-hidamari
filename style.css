@@ -127,6 +127,14 @@
   padding: 0;
 }
 .dot.active { background: #fff;}
+.menu-btn {
+  display: none;
+  background: none;
+  border: 0;
+  color: #fff;
+  font-size: 24px;
+  cursor: pointer;  
+}
 
 /* スマホ（幅640px以下）のときだけ */
 @media (max-width: 640px) {
@@ -137,4 +145,20 @@
     .site-header nav a {
       margin-left: 10px;
     }
+  }
+@media (max-width: 640px) {
+  .menu-btn { display: block; }
+  .site-nav { display: none; }
+  .site-nav.open {
+    display: block;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: #6f4e37;
+    padding: 10px 20px;
+  }
+  .site-nav.open a { display: block; padding: 10px 0;}
+  .site-header { position: relative; }
+  .site-nav.open { z-index: 10;}
 }

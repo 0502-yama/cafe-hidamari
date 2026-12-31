@@ -9,7 +9,8 @@
   <body>
     <header class="site-header">
       <div class="logo">Cafe-ひだまり</div>
-      <nav>
+      <button class="menu-btn" id="menuBtn" aria-label="メニューを開く">&#9776;</button>
+      <nav class="site-nav" id="siteNav">
         <a href="#menu">メニュー</a>
         <a href="#news">お知らせ</a>
         <a href="#access">アクセス</a>
@@ -134,5 +135,15 @@
       setInterval(function(){
         showPhoto(heroIndex + 1);
       }, 4000);
+      const menuBtn = document.getElementById(`menuBtn`);
+      const siteNav = document.getElementById(`siteNav`);
+      menuBtn.addEventListener(`click`, function () {
+        siteNav.classList.toggle(`open`);
+        if(siteNav.classList.contains(`open`)){
+          menuBtn.innerHTML = `&times;`;
+        } else {
+          menuBtn.innerHTML = `&#9776;`;
+        }
+      });
       </script>
   </body>
